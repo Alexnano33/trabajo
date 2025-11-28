@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aerolíneas Comadreja — Manual y Política</title>
+  <style>
+    :root{--accent:#0b6b8a;--muted:#6b7280;--bg:#ffffff}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:var(--bg); color:#0f172a}
+    header{background:linear-gradient(90deg, rgba(11,107,138,0.98), rgba(8,61,73,0.95));color:#fff;padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:8px 0 0;color:rgba(255,255,255,0.9)}
+    nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    nav a{color:#fff;text-decoration:none;background:rgba(255,255,255,0.06);padding:8px 12px;border-radius:8px;font-size:0.9rem}
+    main{padding:28px 20px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}nav{overflow-x:auto}}
+    section.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .toc{position:sticky;top:20px}
+    .toc h3{margin-top:0}
+    ul.toc-list{list-style:none;padding:0;margin:0}
+    ul.toc-list li{margin:8px 0}
+    ul.toc-list a{color:var(--accent);text-decoration:none}
+    .job{border-left:4px solid var(--accent);padding:12px;margin:12px 0;border-radius:6px}
+    details{margin:8px 0;padding:10px;background:#f8fafc;border-radius:8px}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:0.9rem}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    .meta{color:var(--muted);font-size:0.9rem}
+    .embed-link{word-break:break-all}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Aerolíneas Comadreja</h1>
+      <p class="lead">Versión web generada a partir del documento de políticas y manuales de la compañía.</p>
+      <nav>
+        <a href="#mision">Misión & Visión</a>
+        <a href="#estructura">Estructura</a>
+        <a href="#puestos">Descripción de puestos</a>
+        <a href="#onboarding">Onboarding</a>
+        <a href="#comunicacion">Comunicación interna</a>
+        <a href="#riesgos">Prevención de riesgos</a>
+        <a href="#anexos">Anexos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <div>
+        <section id="mision" class="card">
+          <h2>Misión y Visión</h2>
+          <p><strong>Misión:</strong> Dar servicio de calidad de transporte a las grandes ciudades de todo el mundo.</p>
+          <p><strong>Visión:</strong> Llegar a ser la mejor valorada en la categoría de aerolíneas de lujo.</p>
+        </section>
+
+        <section id="estructura" class="card">
+          <h2>Estructura organizativa</h2>
+          <p>La empresa tiene una <em>estructura organizativa matricial mixta</em>. Consulta el diseño en Canva.</p>
+        </section>
+
+        <section id="puestos" class="card">
+          <h2>Descripción de puestos</h2>
+          <details open>
+            <summary><strong>Departamento de vuelos</strong></summary>
+            <div class="job">
+              <p>Responsabilidad: planificación y seguimiento de vuelos.</p>
+            </div>
+          </details>
+        </section>
+
+        <section id="onboarding" class="card">
+          <h2>Proceso de Onboarding</h2>
+          <p>Acogida, tour por instalaciones, explicación de código de conducta y periodo de adaptación.</p>
+        </section>
+
+        <section id="manual" class="card">
+          <h2>Manual de acogida</h2>
+          <p>Valores: Calidad, Compromiso, Seguridad, Puntualidad.</p>
+        </section>
+
+        <section id="comunicacion" class="card">
+          <h2>Comunicación interna</h2>
+          <p>Uso de email corporativo, reuniones, SharePoint y buzón de quejas.</p>
+        </section>
+
+        <section id="riesgos" class="card">
+          <h2>Prevención de riesgos</h2>
+          <p>Evaluaciones, formación PRL y vigilancia de la salud.</p>
+        </section>
+
+        <section id="anexos" class="card">
+          <h2>Anexos</h2>
+          <p>Autoevaluaciones y formularios.</p>
+        </section>
+      </div>
+
+      <aside class="toc card toc">
+        <h3>Índice rápido</h3>
+        <ul class="toc-list">
+          <li><a href="#mision">Misión & Visión</a></li>
+          <li><a href="#estructura">Estructura organizativa</a></li>
+          <li><a href="#puestos">Puestos</a></li>
+          <li><a href="#onboarding">Onboarding</a></li>
+          <li><a href="#manual">Manual</a></li>
+          <li><a href="#comunicacion">Comunicación</a></li>
+          <li><a href="#riesgos">Riesgos</a></li>
+          <li><a href="#anexos">Anexos</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">Aerolíneas Comadreja — Web generada automáticamente.</div>
+  </footer>
+</body>
+</html>
